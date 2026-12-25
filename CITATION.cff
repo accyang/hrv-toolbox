@@ -1,0 +1,93 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it together with the papers that
+  define the indices (listed under references and in README.md).
+title: "HRV toolbox: heart rate variability indices for MATLAB and Python"
+abstract: >-
+  Cleaning of RR-interval series and time-domain, frequency-domain, Poincare
+  and detrended-fluctuation indices of heart rate variability, with MATLAB and
+  Python implementations that give the same results.
+type: software
+version: 1.0.0
+date-released: "2026-12-25"
+license: BSD-3-Clause
+url: "https://precisionpsychiatry.org/tools/"
+repository-code: "https://github.com/accyang/hrv-toolbox"
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+    affiliation: >-
+      Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung
+      University and Taipei Veterans General Hospital
+keywords:
+  - heart rate variability
+  - RR intervals
+  - detrended fluctuation analysis
+  - Poincare plot
+  - autonomic nervous system
+references:
+  - type: article
+    title: "Heart rate variability: standards of measurement, physiological interpretation and clinical use"
+    authors:
+      - name: "Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology"
+    journal: "Circulation"
+    year: 1996
+    volume: 93
+    issue: 5
+    start: 1043
+    end: 1065
+    doi: 10.1161/01.CIR.93.5.1043
+  - type: article
+    title: "Quantification of scaling exponents and crossover phenomena in nonstationary heartbeat time series"
+    authors:
+      - family-names: Peng
+        given-names: C. K.
+      - family-names: Havlin
+        given-names: S.
+      - family-names: Stanley
+        given-names: H. E.
+      - family-names: Goldberger
+        given-names: A. L.
+    journal: "Chaos"
+    year: 1995
+    volume: 5
+    issue: 1
+    start: 82
+    end: 87
+    doi: 10.1063/1.166141
+  - type: article
+    title: "Do existing measures of Poincare plot geometry reflect nonlinear features of heart rate variability?"
+    authors:
+      - family-names: Brennan
+        given-names: M.
+      - family-names: Palaniswami
+        given-names: M.
+      - family-names: Kamen
+        given-names: P.
+    journal: "IEEE Transactions on Biomedical Engineering"
+    year: 2001
+    volume: 48
+    issue: 11
+    start: 1342
+    end: 1347
+    doi: 10.1109/10.959330
+  - type: article
+    title: "The pNNx files: re-examining a widely used heart rate variability measure"
+    authors:
+      - family-names: Mietus
+        given-names: J. E.
+      - family-names: Peng
+        given-names: C. K.
+      - family-names: Henry
+        given-names: I.
+      - family-names: Goldsmith
+        given-names: R. L.
+      - family-names: Goldberger
+        given-names: A. L.
+    journal: "Heart"
+    year: 2002
+    volume: 88
+    issue: 4
+    start: 378
+    end: 380
+    doi: 10.1136/heart.88.4.378
